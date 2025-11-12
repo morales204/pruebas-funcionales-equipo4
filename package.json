@@ -1,0 +1,23 @@
+{
+  "name": "pruebas-funcionales-equipo4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/morales204/pruebas-funcionales-equipo4.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/morales204/pruebas-funcionales-equipo4/issues"
+  },
+  "homepage": "https://github.com/morales204/pruebas-funcionales-equipo4#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
